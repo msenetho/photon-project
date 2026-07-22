@@ -4,11 +4,12 @@
 
 *A networked laser tag management and gameplay system.*
 
-![Language](https://img.shields.io/github/languages/top/msenetho/photon-project)
-![Repo Size](https://img.shields.io/github/repo-size/msenetho/photon-project)
-![Last Commit](https://img.shields.io/github/last-commit/msenetho/photon-project)
-![Issues](https://img.shields.io/github/issues/msenetho/photon-project)
-![License](https://img.shields.io/github/license/msenetho/photon-project)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-GUI-FFB000?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Psycopg2](https://img.shields.io/badge/Psycopg2-Driver-336791?style=for-the-badge)
+![UDP Sockets](https://img.shields.io/badge/UDP-Networking-00599C?style=for-the-badge)
+![Playsound](https://img.shields.io/badge/Playsound-Audio-8A2BE2?style=for-the-badge)
 
 </div>
 
