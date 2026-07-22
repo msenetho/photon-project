@@ -1,51 +1,154 @@
-# Photon-Project-Team-6
+<div align="center">
 
-## Team Members
+# Photon
 
-| Real Name         | Github Username |
-|:-----------------:|:---------------:|
-| Adam Wilson       | awilso14        |
-| Matthew Senetho   | Mearion         |
-| Sebastian Cabrera | BurstingMocha85 |
-| Evan Gassaway     | evangassaway25  |
+*A networked laser tag management and gameplay system.*
 
-## Instructions to run the project
+![Language](https://img.shields.io/github/languages/top/msenetho/photon-project)
+![Repo Size](https://img.shields.io/github/repo-size/msenetho/photon-project)
+![Last Commit](https://img.shields.io/github/last-commit/msenetho/photon-project)
+![Issues](https://img.shields.io/github/issues/msenetho/photon-project)
+![License](https://img.shields.io/github/license/msenetho/photon-project)
 
-### 1. Prerequisites and Required Installations
-* Debian Virtual Machine
-* PostgreSQL (This is already installed on the Virtual Machine)
-    * Database name: photon
-    * Table name: players
-* Any version of Python 3
-* Git
-* Required Python Libraries (these will be installed by running install.sh in step 3)
-    * tkinter
-    * pygame
-    * psycopg2-binary
-    * pillow
+</div>
 
-### 2. Clone The Repository
-* To clone this repository to the virtual machine run these commands:
-    * git clone https://github.com/UARKTeam6/Photon-Project-Team-6.git
-    * cd Photon-Project-Team-6
+---
 
-### 3. Setup and Install Required Libaries
-* These commands will install the required Python libraries:
-    * chmod +x install.sh
-    * ./install.sh
-         * Password: student
+## Overview
 
-### 4. Running the Photon Game
-* Use the following command to run the game
-    * python3 main.py
-### 5. Additional Notes and Gameplay
-* The game uses UDP sockets for communication:
-    * Broadcast: 0.0.0.0 :7500
-    * Receive: 127.0.0.1 :7501
-* You will be greeted by a splash entry screen for approximately 3 seconds
-* Next you will see a player entry screen and fill in the player id number
-    * To clear entries press f12 and to start game press f5
-* After starting the game you will see the play action screen
-* Once the game ends you can press f1 to clear player data and return to the player entry screen
+Photon is a desktop application developed to manage and operate a multiplayer laser tag game. It provides an interface for player registration, real-time score tracking, gameplay management, and network communication between laser tag equipment.
 
+The project emphasizes modular software design, networking, database integration, and real-time event processing.
 
+Originally developed as a semester-long software engineering project at the University of Arkansas, Photon continues to serve as a demonstration of collaborative software development and systems integration.
+
+---
+
+## Features
+
+- Player registration interface
+- Splash screen and game setup
+- Real-time gameplay screen
+- UDP networking for equipment communication
+- PostgreSQL database integration
+- Live score updates
+- Countdown gameplay timer
+- Random music playback
+- Friendly-fire and base-hit detection
+- Multiple network configuration support
+- Modular screen-based architecture
+
+---
+
+## Technologies
+
+- Python
+- Tkinter
+- PostgreSQL
+- Psycopg2
+- UDP Sockets
+- Playsound
+
+---
+
+## Architecture
+
+Photon follows a modular architecture where each major application screen is separated into its own module while the main application remains lightweight. This organization improves maintainability, debugging, and future feature development. :contentReference[oaicite:1]{index=1}
+
+Major components include:
+
+- Splash Screen
+- Player Entry
+- Action Screen
+- Database Layer
+- Networking Layer
+- Audio System
+- Game Logic
+
+---
+
+## Gameplay Features
+
+The application supports:
+
+- Player registration
+- Automatic equipment communication
+- Six-minute timed matches
+- Real-time score updates
+- Friendly fire handling
+- Base hit detection
+- Music synchronized with gameplay
+- Automatic game start and end events
+
+These capabilities were developed incrementally across multiple development sprints. :contentReference[oaicite:2]{index=2}
+
+---
+
+## Building
+
+```bash
+git clone https://github.com/msenetho/photon-project.git
+cd photon-project
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python main.py
+```
+
+---
+
+## Project Timeline
+
+### Sprint 1
+- Project architecture
+- Team workflow
+- Screen organization
+
+### Sprint 2
+- Player registration
+- Database integration
+- UDP communication
+- Equipment networking
+
+### Sprint 3
+- Gameplay screen
+- Countdown timer
+- Game controls
+
+### Sprint 4
+- Music system
+- Live scoring
+- Hit detection
+- Base scoring
+- Traffic generator integration
+
+---
+
+## Contributors
+
+Developed by Team 6
+
+- Sebastian Cabrera
+- Evan Gassaway
+- Adam Wilson
+- Matthew Senetho
+
+---
+
+## Background
+
+Photon was created as part of a University of Arkansas software engineering course. The project challenged our team to design and implement a complete laser tag management system while practicing agile development, sprint planning, networking, database integration, and collaborative software engineering. :contentReference[oaicite:3]{index=3}
+
+---
+
+## License
+
+MIT License
