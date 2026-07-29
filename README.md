@@ -54,7 +54,7 @@ Originally developed as a semester-long software engineering project at the Univ
 
 ## Architecture
 
-Photon follows a modular architecture where each major application screen is separated into its own module while the main application remains lightweight. This organization improves maintainability, debugging, and future feature development. :contentReference[oaicite:1]{index=1}
+Photon follows a modular architecture where each major application screen is separated into its own module while the main application remains lightweight. This organization improves maintainability, debugging, and future feature development.
 
 Major components include:
 
@@ -81,7 +81,7 @@ The application supports:
 - Music synchronized with gameplay
 - Automatic game start and end events
 
-These capabilities were developed incrementally across multiple development sprints. :contentReference[oaicite:2]{index=2}
+These capabilities were developed incrementally across multiple development sprints.
 
 ---
 
@@ -146,7 +146,7 @@ Developed by Team 6
 
 ## Background
 
-Photon was created as part of a University of Arkansas software engineering course. The project challenged our team to design and implement a complete laser tag management system while practicing agile development, sprint planning, networking, database integration, and collaborative software engineering. :contentReference[oaicite:3]{index=3}
+Photon was created as part of a University of Arkansas software engineering course. The project challenged our team to design and implement a complete laser tag management system while practicing agile development, sprint planning, networking, database integration, and collaborative software engineering.
 
 ---
 
